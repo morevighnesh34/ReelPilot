@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.reelpilot.app.data.SettingsRepositoryTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-11-16T19:22:39.040Z" hostname="XNOR" time="0.165">
+  <properties/>
+  <testcase name="invalidSettingsAreClampedBeforeSaving" classname="com.reelpilot.app.data.SettingsRepositoryTest" time="0.125"/>
+  <testcase name="persistsAllSettingsAcrossStoreRecreation" classname="com.reelpilot.app.data.SettingsRepositoryTest" time="0.018"/>
+  <testcase name="invalidStoredValuesHaveSafeFallbacks" classname="com.reelpilot.app.data.SettingsRepositoryTest" time="0.016"/>
+  <testcase name="intervalAndOverlayValidationHandlesBothBounds" classname="com.reelpilot.app.data.SettingsRepositoryTest" time="0.001"/>
+  <testcase name="defaultsAreSafe" classname="com.reelpilot.app.data.SettingsRepositoryTest" time="0.004"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

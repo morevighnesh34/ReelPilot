@@ -1,0 +1,9 @@
+--------- beginning of main
+11-17 14:57:24.023  4541  4541 D ReelPilotLatency: command=AUTO_SCROLL_ON source=button success=true received_ns=1299435432400 recognized_ns=1299435446300 dispatched_ns=1299435482000 completed_ns=1299448698600 recognition_to_dispatch_ms=0.0496 recognition_to_completion_ms=13.2662
+11-17 14:57:32.166  5784  5784 I ReelPilotFixture: MEDIA_END page=0
+11-17 14:57:32.526  5784  5784 I ReelPilotFixture: NAVIGATION page=1
+11-17 14:57:32.580  4541  4541 D ReelPilotLatency: command=NEXT source=automatic success=true received_ns=1307596861300 recognized_ns=1307596874300 dispatched_ns=1307614069700 completed_ns=1307995357400 recognition_to_dispatch_ms=17.2084 recognition_to_completion_ms=398.4961
+11-17 14:57:40.641  5784  5784 I ReelPilotFixture: MEDIA_END page=1
+11-17 14:57:40.714  5784  5784 I ReelPilotFixture: NAVIGATION page=2
+11-17 14:57:41.021  4541  4541 D ReelPilotLatency: command=NEXT source=automatic success=true received_ns=1316071517400 recognized_ns=1316071535800 dispatched_ns=1316091765400 completed_ns=1316445748200 recognition_to_dispatch_ms=20.248 recognition_to_completion_ms=374.2308
+11-17 14:57:41.037  5784  5784 I ReelPilotFixture: NAVIGATION page=3

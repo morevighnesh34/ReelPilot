@@ -1,0 +1,9 @@
+--------- beginning of main
+11-17 14:59:21.553  4541  4541 D ReelPilotLatency: command=PREVIOUS source=button success=true received_ns=1416602414800 recognized_ns=1416602437800 dispatched_ns=1416614872400 completed_ns=1416978904700 recognition_to_dispatch_ms=12.4576 recognition_to_completion_ms=376.4899
+11-17 14:59:22.413  5784  5784 I ReelPilotFixture: NAVIGATION page=4
+11-17 14:59:22.676  4541  4541 D ReelPilotLatency: command=NEXT source=button success=true received_ns=1417721675900 recognized_ns=1417721693300 dispatched_ns=1417744536600 completed_ns=1418100487900 recognition_to_dispatch_ms=22.8607 recognition_to_completion_ms=378.812
+11-17 14:59:22.743  5784  5784 I ReelPilotFixture: NAVIGATION page=5
+11-17 14:59:23.474  4541  4541 D ReelPilotLatency: command=AUTO_SCROLL_ON source=button success=true received_ns=1418879185900 recognized_ns=1418879202300 dispatched_ns=1418879316300 completed_ns=1418899743100 recognition_to_dispatch_ms=0.1304 recognition_to_completion_ms=20.5572
+11-17 14:59:25.654  4541  4541 D ReelPilotLatency: command=VIDEO_PAUSE source=button success=true received_ns=1421051864600 recognized_ns=1421051893600 dispatched_ns=1421051922000 completed_ns=1421079987100 recognition_to_dispatch_ms=0.0574 recognition_to_completion_ms=28.1225
+11-17 14:59:25.658  5784  5784 I ReelPilotFixture: MEDIA_PAUSE page=5
+11-17 14:59:25.728  4541  4541 D ReelPilotLatency: command=SCROLL_RESUME source=button success=true received_ns=1421153084200 recognized_ns=1421153233400 dispatched_ns=1421153379500 completed_ns=1421153626900 recognition_to_dispatch_ms=0.2953 recognition_to_completion_ms=0.5427

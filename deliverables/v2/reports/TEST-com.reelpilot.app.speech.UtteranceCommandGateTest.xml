@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.reelpilot.app.speech.UtteranceCommandGateTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-11-16T21:24:48.642Z" hostname="XNOR" time="0.002">
+  <properties/>
+  <testcase name="unstablePartialsResetTheStabilityWindow" classname="com.reelpilot.app.speech.UtteranceCommandGateTest" time="0.001"/>
+  <testcase name="ambiguousPrefixCommandsNeverExecuteFromPartials" classname="com.reelpilot.app.speech.UtteranceCommandGateTest" time="0.0"/>
+  <testcase name="missingLowOrInvalidConfidenceRequiresFinal" classname="com.reelpilot.app.speech.UtteranceCommandGateTest" time="0.0"/>
+  <testcase name="finalDisagreementCannotRunASecondCommand" classname="com.reelpilot.app.speech.UtteranceCommandGateTest" time="0.0"/>
+  <testcase name="unknownOrMultipleFinalCommandsExecuteNothing" classname="com.reelpilot.app.speech.UtteranceCommandGateTest" time="0.0"/>
+  <testcase name="stableHighConfidencePartialCommitsOnce" classname="com.reelpilot.app.speech.UtteranceCommandGateTest" time="0.0"/>
+  <testcase name="disablingFastModeRetainsFinalOnlyBehavior" classname="com.reelpilot.app.speech.UtteranceCommandGateTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.reelpilot.app.commands.CommandProcessorTest" tests="8" skipped="0" failures="0" errors="0" timestamp="2026-11-16T21:24:48.366Z" hostname="XNOR" time="0.013">
+  <properties/>
+  <testcase name="commonRecognitionMistakes" classname="com.reelpilot.app.commands.CommandProcessorTest" time="0.005"/>
+  <testcase name="playbackCommandsRemainIndependentFromScrollCommands" classname="com.reelpilot.app.commands.CommandProcessorTest" time="0.0"/>
+  <testcase name="normalizesCaseWhitespaceAndPunctuation" classname="com.reelpilot.app.commands.CommandProcessorTest" time="0.001"/>
+  <testcase name="naturalVariations" classname="com.reelpilot.app.commands.CommandProcessorTest" time="0.0"/>
+  <testcase name="offAndStopRemainDifferent" classname="com.reelpilot.app.commands.CommandProcessorTest" time="0.0"/>
+  <testcase name="everyAliasMapsToItsTypedCommand" classname="com.reelpilot.app.commands.CommandProcessorTest" time="0.006"/>
+  <testcase name="coreCommandsAreComplete" classname="com.reelpilot.app.commands.CommandProcessorTest" time="0.0"/>
+  <testcase name="unknownAndMultipleCommandsAreRejected" classname="com.reelpilot.app.commands.CommandProcessorTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
