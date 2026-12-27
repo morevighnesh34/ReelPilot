@@ -4,6 +4,13 @@
 **/build/
 local.properties
 *.jks
+*.keystore
 .idea/
 *.iml
 validation/build/
+
+# Local release artifacts: upload these to GitHub Releases instead of committing them
+release-artifacts/
+deliverables/
+*.apk
+*.aab

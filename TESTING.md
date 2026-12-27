@@ -1,6 +1,6 @@
 # V2 on-phone acceptance checks
 
-These are acceptance instructions, not claims that every check was performed. Actual build/emulator results are in `deliverables/v2/VERIFICATION.md`. No physical-device or current Instagram/Facebook/YouTube integration testing is claimed unless explicitly recorded there.
+These are acceptance instructions, not claims that every check was performed. Actual build/emulator results are in `docs/verification/v2.md`. No physical-device or current Instagram/Facebook/YouTube integration testing is claimed unless explicitly recorded there.
 
 1. Install V2 over V1. Verify saved interval/overlay preferences persist and old soundFeedback=true migrates to silent scrolling. Voice feedback starts off. Start with permissions denied; controls explain setup without crashing.
 2. Manually enable accessibility. Close the Activity with Back and reopen several times. Confirm Connected with a real binding in `adb shell dumpsys accessibility`; no toggling should be needed for ordinary reopen. Restart the app process where permitted and check delayed binding. Connecting becomes Disconnected after its grace period if permission remains enabled; a later callback restores Connected.

@@ -1,13 +1,42 @@
-# ReelPilot 2.0
+# ReelPilot
 
-ReelPilot controls vertical feeds using Android accessibility gestures, speech recognition and a real floating WindowManager overlay. V2 upgrades the existing application in place. No account, backend, API key, saved recordings or custom cloud service is required.
+**Voice- and gesture-controlled Android overlay for navigating vertical feeds.**
+
+![ReelPilot home screen](docs/assets/reelpilot-home.png)
+
+ReelPilot is a native Android app built with Kotlin and Jetpack Compose. It uses Android accessibility gestures, speech recognition, and a floating `WindowManager` overlay to navigate vertical feeds without touching the screen. No account, backend, API key, saved recordings, or custom cloud service is required.
+
+[Download latest release](https://github.com/morevighnesh34/ReelPilot/releases/latest) · [Verification report](docs/verification/v2.md) · [Phone test checklist](TESTING.md)
+
+> **Project status:** Personal/experimental Android project. Accessibility, media-session, and target-app behavior vary by Android version, OEM, and app. Review the limitations below before installing. ReelPilot is not affiliated with Instagram, Facebook, YouTube, or Google.
+
+## What it does
+
+- Controls the next/previous item with Android accessibility swipe gestures.
+- Accepts push-to-talk and hands-free voice commands through Android `SpeechRecognizer`.
+- Provides a real floating overlay with compact and expanded controls.
+- Supports Smart, Timer, and Manual automation modes.
+- Keeps scrolling silent by default and stores no recordings or notification contents.
+- Includes unit tests, lint checks, and an isolated media-session validation fixture.
+
+## At a glance
+
+| Item | Details |
+| --- | --- |
+| Platform | Android 8.0+ / API 26+ |
+| Language | Kotlin 2.2.21 |
+| UI | Jetpack Compose + Material 3 |
+| Build | Gradle 8.13, AGP 8.13.2, JDK 17, compile/target SDK 36 |
+| Package | `com.reelpilot.app` |
+| Version | `2.0.0` (version code 2) |
+| Build type | Debug-signed personal testing build |
 
 ## Install
 
-Install `deliverables/v2/ReelPilot-v2-debug.apk` on Android 8.0 / API 26 or newer. This is a debug-signed personal testing build. Copy it to your phone and allow installation from the app that opens it, or use:
+Download the latest APK from [GitHub Releases](https://github.com/morevighnesh34/ReelPilot/releases/latest) and install it on Android 8.0 / API 26 or newer. This is a debug-signed personal testing build. Copy it to your phone and allow installation from the app that opens it, or use:
 
 ```sh
-adb install -r deliverables/v2/ReelPilot-v2-debug.apk
+adb install -r ReelPilot-v2-debug.apk
 ```
 
 Open **Setup** and grant the permissions you want:
@@ -89,7 +118,7 @@ Healthy hands-free sessions reuse the recognizer and restart after a 200ms coold
 
 Foreground eligibility and permissions are checked. Android can reject background microphone starts; start from the visible app when directed. A floating tap works only where Android permits it. Services use START_NOT_STICKY and never promise unlimited background access or unattended restart after termination.
 
-## Android Studio and build
+## Build from source
 
 Open this existing folder in an Android Studio compatible with AGP 8.13.2. Pinned configuration remains Gradle 8.13, AGP 8.13.2, Kotlin/Compose compiler 2.2.21, Compose BOM 2025.10.01, lifecycle 2.9.4, DataStore 1.1.7, coroutines 1.10.2 and JUnit 4.13.2. Compile/target SDK 36, Build Tools 36.1.0, min SDK 26, Java 17. No new third-party library was added for V2.
 
@@ -105,12 +134,18 @@ chmod +x gradlew
 ./gradlew :app:assembleDebug :app:testDebugUnitTest :app:lintDebug
 ```
 
-APK: `app/build/outputs/apk/debug/app-debug.apk`. First build downloads pinned dependencies. The wrapper verifies the Gradle distribution checksum. `:app:dependencies --configuration debugRuntimeClasspath` shows the resolved graph. The source archive excludes SDK paths, caches, generated files and signing keys. Publishing requires your own release signing key and applicable store declarations.
+APK: `app/build/outputs/apk/debug/app-debug.apk`. First build downloads pinned dependencies. The wrapper verifies the Gradle distribution checksum. `:app:dependencies --configuration debugRuntimeClasspath` shows the resolved graph. Build outputs, local SDK paths, caches, and signing keys stay untracked. Publishing a production build requires your own release signing key and applicable store declarations.
+
+GitHub Actions runs the same build, unit-test, and lint checks on pushes and pull requests through `.github/workflows/android-ci.yml`.
 
 ## Verification and architecture
 
 The existing Compose → AppStateViewModel → application-scoped AppRuntime architecture is preserved. Accessibility supplies the live gesture gateway. The runtime shares command, speech, automation, settings, completion and media state across Activity and foreground overlay/voice services. DataStore persists validated settings; sessions never auto-start from saved preferences.
 
-Run `:app:testDebugUnitTest` for parser aliases, partial/final deduplication, lifecycle states, scheduling/manual priority, playback holds, smart completion validity and actual file-backed settings persistence. Run `:app:lintDebug` for Android static checks. `TESTING.md` contains phone acceptance checks. `deliverables/v2/VERIFICATION.md` records actual build/emulator outcomes and explicitly separates them from target-app and physical-device testing. `validation/README.md` describes the isolated media-session fixture.
+Run `:app:testDebugUnitTest` for parser aliases, partial/final deduplication, lifecycle states, scheduling/manual priority, playback holds, smart completion validity and actual file-backed settings persistence. Run `:app:lintDebug` for Android static checks. `TESTING.md` contains phone acceptance checks. `docs/verification/v2.md` records actual build/emulator outcomes and explicitly separates them from target-app and physical-device testing; `docs/verification/v1.md` preserves the original verification notes. Screenshots from verification are under `docs/assets/`. `validation/README.md` describes the isolated media-session fixture.
 
 API references: [Accessibility services](https://developer.android.com/guide/topics/ui/accessibility/views/service), [MediaSessionManager](https://developer.android.com/reference/android/media/session/MediaSessionManager), [SpeechRecognizer](https://developer.android.com/reference/android/speech/SpeechRecognizer).
+
+## License
+
+MIT © 2026 Vighnesh More. See [LICENSE](LICENSE).
